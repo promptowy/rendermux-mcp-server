@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rendermux": {
+      "url": "https://rendermux.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_RENDERMUX_API_KEY"
+      }
+    }
+  }
+}

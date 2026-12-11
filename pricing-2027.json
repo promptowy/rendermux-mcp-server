@@ -1,0 +1,31 @@
+{
+  "updated": "2026-12-11",
+  "billing": "pay-as-you-go (optional Pro Pass $29/mo)",
+  "calculator": "https://rendermux.com/calculator",
+  "models": [
+    {
+      "id": "wan-4",
+      "type": "video",
+      "rate_usd": 0.118,
+      "unit": "second"
+    },
+    {
+      "id": "seedance-2.5-flash",
+      "type": "video",
+      "rate_usd": 0.1524,
+      "unit": "second"
+    },
+    {
+      "id": "veo-3.1-fast",
+      "type": "video",
+      "rate_usd": 0.28,
+      "unit": "clip"
+    },
+    {
+      "id": "nano-banana-pro",
+      "type": "image",
+      "rate_usd": 0.0448,
+      "unit": "image"
+    }
+  ]
+}
