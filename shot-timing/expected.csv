@@ -1,0 +1,4 @@
+shot,timeline_in,timeline_out_exclusive,frames,left_handle,right_handle,handles
+scene01,00:00:00:00,00:00:04:00,96,8,16,ok
+scene02,00:00:04:00,00:00:13:19,235,0,5,short
+scene03,00:00:13:19,00:00:16:19,72,12,12,ok

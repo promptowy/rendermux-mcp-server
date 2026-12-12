@@ -1,0 +1,4 @@
+shot,fps,source_frames,in_frame,out_frame,required_handles
+scene01,24,120,8,104,8
+scene02,24,240,0,235,8
+scene03,24,96,12,84,8

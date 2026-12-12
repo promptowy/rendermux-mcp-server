@@ -9,6 +9,10 @@ Generate production video (`Wan 4`, `Seedance 2.5 Flash`, `Veo 3.1 Fast`, `Kling
 - **1-Click MCP Setup Dashboard:** https://rendermux.com/dashboard/mcp
 - **Creator Studio UI:** https://shotfloor.com/
 
+## Prepare a ShotFloor timeline
+
+[Calculate clip lengths and handles](shot-timing/README.md) from frame numbers before scheduling a batch. [Sample shot list](shot-timing/example.csv) and [expected results](shot-timing/expected.csv) are included. The script runs offline.
+
 ## Quick Setup
 
 ### Claude Code / CLI
@@ -43,6 +47,12 @@ bearer_token_env_var = "RENDERMUX_API_KEY"
 - `estimate_cost` - get exact USD cost before running any generation job
 - `generate_media` - run async/sync video, image, audio, or 3D generation
 - `get_job_status` - poll output URLs and final billed cost
+
+## Compare planned and recorded usage offline
+
+[Check a batch of jobs](usage-check/README.md) with Python. Supply planned quantities, recorded usage and your own rate for each job. See the difference for each line and the batch total. The script runs locally without an API key and makes no generation requests.
+
+[Example jobs](usage-check/example.csv) - [Expected breakdown](usage-check/expected.csv)
 
 ## License
 MIT - maintained by [RenderMux](https://rendermux.com/).

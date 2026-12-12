@@ -1,0 +1,5 @@
+job,unit,planned_amount,recorded_amount,difference
+clip01,second,0.48,0.72,0.24
+clip02,clip,0.8,0.8,0.0
+preview,image,0.15,0.10,-0.05
+TOTAL,,1.43,1.62,0.19
